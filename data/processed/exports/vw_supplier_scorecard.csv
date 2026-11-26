@@ -1,0 +1,6 @@
+supplier_name,sku_count,total_reported_revenue,total_units_sold,avg_unit_mfg_cost,avg_unit_contrib_margin,avg_supplier_lead_days,avg_defect_rate_pct,qc_fail_skus,qc_fail_rate_pct,neg_margin_skus,total_logistics_cost
+Supplier 5,18,110343.48,8662,44.77,-5.7,18.1,2.67,7,38.9,8,9648.41
+Supplier 3,15,97795.98,8083,43.63,-2.97,20.1,2.47,3,20.0,9,7032.0
+Supplier 2,22,125467.45,11068,41.62,-0.82,18.5,2.36,8,36.4,10,11330.6
+Supplier 4,18,86468.97,7206,62.71,-22.14,15.2,2.34,12,66.7,12,9392.58
+Supplier 1,27,157528.98,11080,45.25,8.46,14.8,1.8,6,22.2,10,15520.98

@@ -1,0 +1,16 @@
+product_type,hub_location,sku_count,total_reported_revenue,total_units_sold,avg_unit_price,avg_unit_mfg_cost,avg_unit_contrib_margin,loss_making_skus,low_stock_skus,avg_defect_rate_pct
+cosmetics,Mumbai,8,49156.5,3208,54.49,32.12,16.02,2,1,1.72
+cosmetics,Delhi,6,37429.69,4003,49.09,40.01,3.08,2,1,2.19
+cosmetics,Chennai,5,31461.95,1743,78.39,50.01,23.53,1,3,1.93
+cosmetics,Kolkata,4,24163.57,1262,57.34,46.6,3.68,1,0,1.9
+cosmetics,Bangalore,3,19309.56,1541,46.51,61.96,-21.51,2,0,1.9
+haircare,Bangalore,9,51654.35,2160,45.66,50.64,-10.71,6,3,1.92
+haircare,Mumbai,7,44423.99,3117,36.66,46.02,-16.05,4,3,2.22
+haircare,Kolkata,8,35027.71,3407,40.45,48.91,-14.28,5,1,2.71
+haircare,Chennai,6,28723.46,2321,61.36,46.64,9.3,2,1,3.32
+haircare,Delhi,4,14625.91,2606,51.28,49.62,-4.21,2,1,2.5
+skincare,Kolkata,13,77886.27,8101,52.57,36.07,11.17,6,3,2.15
+skincare,Chennai,9,58957.43,4704,66.98,54.77,8.09,3,4,2.58
+skincare,Mumbai,7,44174.53,3101,39.38,32.71,0.98,3,1,2.47
+skincare,Bangalore,6,31637.82,1719,22.36,79.04,-62.32,6,2,2.45
+skincare,Delhi,5,28972.12,3106,38.89,58.94,-23.36,4,3,2.05

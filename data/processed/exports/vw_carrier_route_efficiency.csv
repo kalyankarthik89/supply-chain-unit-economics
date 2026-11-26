@@ -1,0 +1,13 @@
+shipping_carrier,transport_mode,shipments_skus,total_units_moved,total_reported_revenue,avg_shipping_days,avg_unit_shipping_cost,total_route_cost,avg_route_cost_per_sku,logistics_to_rev_pct
+Carrier C,Air,7,899,38210.29,6.57,5.46,4894.11,699.16,12.81
+Carrier B,Road,11,4865,59537.77,4.91,4.98,6650.08,604.55,11.17
+Carrier C,Road,7,3356,38024.9,3.71,6.55,4222.71,603.24,11.11
+Carrier A,Rail,7,4511,35802.67,7.43,6.4,3910.98,558.71,10.92
+Carrier B,Rail,15,7015,81651.3,6.33,5.23,8301.15,553.41,10.17
+Carrier A,Air,5,2945,20875.24,5.6,6.25,2663.16,532.63,12.76
+Carrier B,Air,14,7038,96649.81,4.21,6.22,7047.24,503.37,7.29
+Carrier C,Rail,6,1967,47536.47,6.17,4.98,2956.8,492.8,6.22
+Carrier A,Road,11,4899,61752.57,5.18,5.47,5175.41,470.49,8.38
+Carrier C,Sea,9,3907,61108.52,7.33,5.38,4198.45,466.49,6.87
+Carrier A,Sea,5,2726,24199.56,7.0,3.88,2177.51,435.5,9.0
+Carrier B,Sea,3,1971,12255.76,6.67,5.55,726.97,242.32,5.93
